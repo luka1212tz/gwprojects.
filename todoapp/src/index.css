@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #181824;
+  transition: background 0.3s;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+
+.header {
+  height: 300px;
+  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453053013278068827/bg-desktop-dark.jpg?ex=696864d2&is=69671352&hm=4776d4bdd7dead0a944b5eb0796b098ea88fabe8ff00476a669c0f5990e69a87&);
+  background-size: cover;
+  background-position: center;
+}
+
+
+
+
+.top {
+  width: 540px;
+  margin: 0 auto;
+  padding-top: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.txt1 {
+  color: white;
+  font-size: 40px;
+  letter-spacing: 15px;
+}
+
+.themeBtn {
+  width: 26px;
+  height: 26px;
+  background: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453057735917568172/icon-sun.png?ex=69686938&is=696717b8&hm=d73b5ee122dd5784529255bfe6fcdd560dcfdd8506ed08eb9b7a64d3458771f5&)
+    no-repeat center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+}
+
+
+body.light {
+  background: white;
+}
+
+body.light .header {
+  background-image: url("https://cdn.discordapp.com/attachments/1327353874733862932/1453055567751811224/bg-desktop-light.jpg?ex=69686733&is=696715b3&hm=01c565bc6948396a79940f6d4f00ce5321a2f2545608768b2c38359e492f3794&");
+}
+
+body.light .themeBtn {
+  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453062410330968220/icon-moon.png?ex=69686d93&is=69671c13&hm=6086c9f23fcdbaa59f32422167929e2d3f7be317f25f61e3c7f49e11e6fd9a75&)
+}
+
+div.light{
+  color: white;
+}
+
+
+.app {
+  width: 540px;
+  margin: -150px auto 0;
+}
+
+
+
+.cnt {
+  background: #25273c;
+  border-radius: 7px;
+  padding: 18px;
+  transition: background 0.3s;
+}
+
+.input1 {
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+}
+
+.input1::placeholder {
+  color: #777;
+}
+
+
+
+.list {
+  background: #25273c;
+  margin-top: 20px;
+  border-radius: 7px 7px 0 0;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border-bottom: 1px solid #3a3c5a;
+  color: white;
+  cursor: pointer;
+}
+
+.circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid gray;
+  flex-shrink: 0;
+}
+
+.todo.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo.done .circle {
+  background: linear-gradient(#57ddff, #c058f3);
+  border: none;
+}
+
+
+
+.bottom {
+  background: #25273c;
+  height: 50px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: gray;
+  font-size: 14px;
+  border-radius: 0 0 7px 7px;
+  transition: background 0.3s;
+}
+
+.filters button,
+.bottom button {
+  background: none;
+  border: none;
+  color: gray;
+  cursor: pointer;
+}
+
+
+
+
+
+.light .cnt,
+.light .list,
+.light .bottom {
+  background: whitesmoke;
+}
+
+.light .todo,
+.light .bottom,
+.light .filters button,
+.light .bottom button {
+  color: black;
+}
+
+.light .input1 {
+  color: black;
+}
+
+.light .input1::placeholder {
+  color: black;
+}
+
+.light .todo {
+  border-bottom: 1px solid gray;
+}
+
+.light .circle {
+  border: 1px solid gray;
+}
+
+
+@media (max-width: 550px) {
+  .header {
+  background-image: url(https://media.discordapp.net/attachments/1327353874733862932/1453055568510976103/bg-mobile-dark.jpg?ex=69686734&is=696715b4&hm=4bff8f66d3e841eaf7fc086143e49410b40f36526f21de7d812bc002c0351822&=&format=webp&width=300&height=160);
+  
+  min-width: 550px;
+}
+
+}

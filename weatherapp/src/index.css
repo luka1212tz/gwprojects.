@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: rgb(2, 1, 43);
+  color: white;
+}
+
+.app {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 40px 60px;
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  gap: 40px;
+}
+
+.txtbox1 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.txt1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.txt2 {
+  font-size: 60px;
+}
+
+.search {
+  
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.search input {
+  width: 600px;
+  height: 54px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  font-size: 20px;
+  background: rgb(37, 37, 63);
+  color: white;
+}
+
+.search button {
+  width: 120px;
+  height: 54px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(70, 87, 217);
+  color: white;
+  cursor: pointer;
+}
+
+.cube1 {
+  grid-column: 1;
+  height: 300px;
+  border-radius: 40px;
+  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1460983025062907976/bg-today-large.png?ex=6968e5f8&is=69679478&hm=9e4943041bfc2ed8bb5aeca4eb4aa38dd8546bb572c4f1291d41117d952182c8&);
+  background-size: cover;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.weather h2 {
+  font-size: 30px;
+}
+
+.weather p {
+  color: rgb(203, 212, 255);
+}
+
+#temp {
+  font-size: 90px;
+}
+
+.details {
+  grid-column: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.box {
+  height: 130px;
+  border-radius: 12px;
+  background: rgb(37, 37, 63);
+  border: rgb(74, 74, 118) 1px solid;
+  padding: 20px;
+}
+
+.box p {
+  color: rgb(203, 212, 255);
+}
+
+.box h3 {
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.diverman {
+  grid-column: 2;
+  grid-row: 3 / span 3;
+  background: rgb(37, 37, 63);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.dp1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.divs {
+  height: 80px;
+  background: rgb(47, 47, 73);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  border: rgb(74, 74, 118) 1px solid;
+}
+
+.lone_wolf {
+  grid-column: 1;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.di7man {
+  grid-column: 1;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+}
+
+.di7man div {
+  height: 100px;
+  background: rgb(47, 47, 73);
+  border-radius: 10px;
+  border: rgb(74, 74, 118) 1px solid;
+  padding: 15px;
+}
+
+.p1 {
+  font-size: 18px;
+}
+
+.p2 {
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+@media (max-width: 1024px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .diverman {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .di7man {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .txt2 {
+    font-size: 36px;
+  }
+
+  #temp {
+    font-size: 55px;
+  }
+
+  .search input {
+    width: 100%;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  .di7man {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cube1 {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+
+
+
