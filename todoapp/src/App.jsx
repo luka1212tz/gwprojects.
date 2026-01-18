@@ -10,6 +10,9 @@ function App() {
   }
 
   function addTodo(e) {
+
+    if (e.key !== "Enter") return
+
     
     let input = document.getElementById("todoInput");
     

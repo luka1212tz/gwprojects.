@@ -16,7 +16,7 @@ html, body {
 
 .header {
   height: 300px;
-  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453053013278068827/bg-desktop-dark.jpg?ex=696864d2&is=69671352&hm=4776d4bdd7dead0a944b5eb0796b098ea88fabe8ff00476a669c0f5990e69a87&);
+  background-image:url("/background/bg-desktop-dark.jpg") ;
   background-size: cover;
   background-position: center;
 }
@@ -42,7 +42,7 @@ html, body {
 .themeBtn {
   width: 26px;
   height: 26px;
-  background: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453057735917568172/icon-sun.png?ex=69686938&is=696717b8&hm=d73b5ee122dd5784529255bfe6fcdd560dcfdd8506ed08eb9b7a64d3458771f5&)
+  background: url("/background/icon-sun.png")
     no-repeat center;
   background-size: contain;
   border: none;
@@ -55,11 +55,11 @@ body.light {
 }
 
 body.light .header {
-  background-image: url("https://cdn.discordapp.com/attachments/1327353874733862932/1453055567751811224/bg-desktop-light.jpg?ex=69686733&is=696715b3&hm=01c565bc6948396a79940f6d4f00ce5321a2f2545608768b2c38359e492f3794&");
+  background-image: url("/background/bg-desktop-light.jpg");
 }
 
 body.light .themeBtn {
-  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1453062410330968220/icon-moon.png?ex=69686d93&is=69671c13&hm=6086c9f23fcdbaa59f32422167929e2d3f7be317f25f61e3c7f49e11e6fd9a75&)
+  background-image: url("/background/icon-moon.png")
 }
 
 div.light{
@@ -191,9 +191,15 @@ div.light{
 
 @media (max-width: 550px) {
   .header {
-  background-image: url(https://media.discordapp.net/attachments/1327353874733862932/1453055568510976103/bg-mobile-dark.jpg?ex=69686734&is=696715b4&hm=4bff8f66d3e841eaf7fc086143e49410b40f36526f21de7d812bc002c0351822&=&format=webp&width=300&height=160);
+  background-image: url("/background/bg-mobile-dark.jpg");
   
   min-width: 550px;
+
+  body.light .header{
+    background-image: url("/background/bg-mobile-light.jpg");
+
+    min-width: 550px;
+  }
 }
 
 }

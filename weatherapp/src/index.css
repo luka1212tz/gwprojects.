@@ -67,7 +67,7 @@ body{
   grid-column: 1;
   height: 300px;
   border-radius: 40px;
-  background-image: url(https://cdn.discordapp.com/attachments/1327353874733862932/1460983025062907976/bg-today-large.png?ex=6968e5f8&is=69679478&hm=9e4943041bfc2ed8bb5aeca4eb4aa38dd8546bb572c4f1291d41117d952182c8&);
+  background-image:url("/background/bg-today-large.png");
   background-size: cover;
   padding: 30px;
   display: flex;
@@ -149,12 +149,26 @@ body{
   gap: 15px;
 }
 
+.di7man img {
+  width: 45px;
+  height: 40px;
+}
+
+.diverman img {
+  width: 34px;
+  height: 34px;
+}
+
 .di7man div {
-  height: 100px;
-  background: rgb(47, 47, 73);
-  border-radius: 10px;
+    height: 120px;
+  background: linear-gradient(180deg, #1c1f4a, #0f1233);
+  border-radius: 12px;
   border: rgb(74, 74, 118) 1px solid;
-  padding: 15px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .p1 {
